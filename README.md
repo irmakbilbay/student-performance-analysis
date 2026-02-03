@@ -1,35 +1,49 @@
-Öğrenci Performans Analizi (Student Performance Analysis) 📊
+# Öğrenci Performans Analizi (Student Performance Analysis) 📊
 
-Bu proje, öğrencilerin matematik, okuma ve yazma notlarını etkileyen faktörleri (cinsiyet, etnik köken, ebeveyn eğitim durumu vb.) analiz etmek ve tahminlemek amacıyla geliştirilmiştir.
+Bu proje, öğrencilerin matematik, okuma ve yazma notlarını etkileyen
+faktörleri (cinsiyet, etnik köken, ebeveyn eğitim durumu vb.)
+analiz etmek ve tahminlemek amacıyla geliştirilmiştir.
 
-🎯 Proje Özeti
+---
 
-Bu çalışmada, makine öğrenmesi algoritmaları kullanılarak öğrencilerin sınav performansları tahmin edilmiş ve başarıyı etkileyen temel faktörler belirlenmiştir.
+## 🎯 Proje Özeti
+Bu çalışmada, makine öğrenmesi algoritmaları kullanılarak öğrencilerin
+sınav performansları tahmin edilmiş ve başarıyı etkileyen temel
+faktörler belirlenmiştir.
 
-📊 İçerik
+---
 
-Keşifsel Veri Analizi (EDA): Veri setindeki dağılımların ve ilişkilerin incelenmesi.
+## 📊 İçerik
 
-Veri Ön İşleme: Kategorik verilerin sayısal verilere dönüştürülmesi (One-Hot Encoding).
+### 🔍 Keşifsel Veri Analizi (EDA)
+Veri setindeki dağılımların ve değişkenler arasındaki ilişkilerin incelenmesi.
 
-Görselleştirme: Korelasyon matrisleri ve dağılım grafikleri.
+### ⚙️ Veri Ön İşleme
+Kategorik verilerin sayısal verilere dönüştürülmesi  
+(**One-Hot Encoding**).
 
-Modelleme: Lineer Regresyon modeli kurulması.
+### 📈 Görselleştirme
+Korelasyon matrisleri ve dağılım grafikleri.
 
-🛠 Kullanılan Teknolojiler
+### 🤖 Modelleme
+Lineer Regresyon modeli kurulması.
 
-Python
+---
 
-Pandas: Veri manipülasyonu için.
+## 🛠 Kullanılan Teknolojiler
+- **Python**
+- **Pandas** – Veri manipülasyonu
+- **Matplotlib / Seaborn** – Veri görselleştirme
+- **Scikit-learn** – Makine öğrenmesi modeli ve metrikler
 
-Matplotlib / Seaborn: Veri görselleştirme için.
+---
 
-Scikit-learn: Makine öğrenmesi modeli ve metrikler için.
+## 📈 Sonuçlar
+- Lineer Regresyon modeli **0.88 R²** skoruna ulaşmıştır.
+- Analiz sonucunda **cinsiyet** ve **etnik kökenin**
+  notlar üzerinde belirleyici bir etkisi olduğu gözlemlenmiştir.
 
-📈 Sonuçlar
+---
 
-Oluşturulan Lineer Regresyon modeli 0.88 R² skoruna ulaşmıştır.
-
-Analiz sonucunda cinsiyet ve etnik kökenin notlar üzerinde belirleyici bir etkisi olduğu gözlemlenmiştir.
-
-Veri Seti Kaynağı: Kaggle
+## 📚 Veri Seti
+**Kaynak:** [Kaggle](https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)
